@@ -4,7 +4,7 @@ ProductMaster  -  Product information, categories and cost prices
 RegionGoals	   -  Region-wise sales targets
 CustomerMaster -  Customer details and customer types
 Pivot Table	   -  Region-wise and category-wise sales analysis
-KPI Workshop	 -  KPI calculations using Pivot Tables
+KPI Workshop	  -  KPI calculations using Pivot Tables
 FinalDashboard -  Sales dashboard with charts, KPIs and slicers
 
  Key Features of the Project
